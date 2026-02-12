@@ -1,0 +1,65 @@
+Homepage Structure (Top to Bottom)
+
+Header
+
+Logo (left)
+
+Menu (right)
+
+“Admissions Open” Button
+
+Hero Section
+
+Full-width banner image/video
+
+School tagline
+
+Apply Now button
+
+Welcome Section
+
+Principal message summary
+
+Short introduction text
+
+Why Choose EPIC Model College
+
+4 feature boxes:
+
+Modern Infrastructure
+
+Academic Excellence
+
+Experienced Faculty
+
+Safe Environment
+
+Academics Overview
+
+Curriculum highlights
+
+Programs offered
+
+Campus Gallery Preview
+
+4–6 image grid
+
+Latest News & Events
+
+3 recent updates
+
+Admissions CTA Section
+
+“Enroll Today”
+
+Inquiry Form Button
+
+Footer
+
+Contact info
+
+Quick links
+
+Social media
+
+Copyright

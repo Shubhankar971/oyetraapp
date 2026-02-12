@@ -1,0 +1,27 @@
+About Us (Sample Content)
+
+Welcome to EPIC Model College
+
+EPIC Model College is committed to delivering excellence in education through innovation, integrity, and inspiration. Our mission is to nurture young minds and prepare students to thrive in a dynamic global environment.
+
+We believe in academic strength, character development, and leadership values that shape future-ready individuals.
+
+
+
+4️ DEVELOPER INVOICE FORMAT
+INVOICE TEMPLATE
+
+Invoice Number: _______
+Date: _______
+
+Bill To:
+EPIC Model College
+
+Description	Amount
+Website Development – Phase 1 (40%)	$______
+Website Development – Phase 2 (30%)	$______
+Website Development – Final Payment (30%)	$______
+
+Total Due: $______
+
+Payment Method: Bank Transfer / Online

@@ -1,0 +1,55 @@
+1.Fixes dates
+Any signup date—no matter how messy—is converted into a clean YYYY-MM-DD format. If it can’t be understood, it’s treated as invalid.
+
+Finds fake or bad leads
+Rows are marked as “low quality” if:
+
+They contain words like test, dummy, fake
+
+The email looks invalid
+
+Important fields (name, email, plan, date) are missing
+
+These are moved to quarantine, not deleted.
+
+Removes duplicates
+If the same person appears multiple times (same email), we keep only one record.
+
+Handles Plan A vs Plan B
+If someone signed up for both plans, we:
+
+Keep the most recent signup
+
+Add a flag: is_multi_plan = True
+
+Outputs two files
+
+members_final.csv → safe for sales/marketing
+
+quarantine.csv → review later if needed
+2.The frustrating part:
+
+“Real” data looks fake—and fake data looks real.
+
+Many leads weren’t obviously bad:
+
+Names like Test User
+
+Emails like abc@abc
+
+Missing plans or dates
+
+Same person signed up multiple times during testing
+
+There’s no universal label saying “this is garbage.”
+We had to infer intent from patterns, which is always imperfect.
+
+How to explain deleting 20% of leads to a non-technical manager:
+
+“About 20% of the leads were created during testing, demos, or incomplete signups.
+Keeping them would hurt sales productivity, reporting accuracy, and conversion rates.
+We didn’t delete them permanently—we quarantined them so nothing is lost, but only real,
+actionable leads go to the sales team.”
+
+Translation:
+Less noise → better metrics → happier sales team → more revenue.

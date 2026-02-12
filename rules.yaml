@@ -1,0 +1,21 @@
+low_quality_keywords:
+  - test
+  - dummy
+  - fake
+  - asdf
+  - sample
+
+required_fields:
+  - name
+  - email
+  - signup_date
+  - plan
+
+email_regex: "[^@]+@[^@]+\\.[^@]+"
+
+confidence_weights:
+  keyword_match: 0.4
+  invalid_email: 0.4
+  missing_field: 0.2
+
+quarantine_threshold: 0.6

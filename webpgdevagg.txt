@@ -1,0 +1,97 @@
+EPIC Model College (EPICMODELCOLLEGE.COM)
+
+This Agreement is made between:
+
+Client: EPIC Model College (Family-owned institution)
+Developer: [Developer / Company Name]
+Project: School Website Development
+
+1️.PROJECT SCOPE
+
+The Developer agrees to design and develop a custom, modern, responsive website for EPIC Model College.
+
+Website Pages Include:
+
+Home
+
+About Us
+
+Academics
+
+Admissions (with inquiry form)
+
+Faculty & Staff
+
+News & Events
+
+Gallery (Photos & Videos)
+
+Contact Us (Map & Form)
+
+All content (logo, images, videos, artwork, test content) will be provided by the Client’s consultant.
+
+2 TECHNOLOGY
+
+Platform: WordPress (Custom Development)
+
+CMS access will be provided to the Client.
+
+No low-quality or unauthorized themes/plugins to be used.
+
+3️HOSTING & DOMAIN
+
+Developer will provide:
+
+Domain: epicmodelcollege.com
+
+Hosting for 1 year
+
+SSL certificate
+
+Basic security & backups
+
+4️ TIMELINE
+
+Total duration: 8 weeks
+
+Delays due to content or approval will extend the timeline accordingly.
+
+5️ PAYMENT TERMS
+
+Total Project Cost: USD $________
+
+Payment Schedule:
+
+40% – Project start
+
+30% – After design approval
+
+30% – After final delivery & launch
+
+No additional charges without written approval.
+
+6️ REVISIONS
+
+Up to 2 design revisions included
+
+Minor content changes before launch included
+
+Major scope changes will be billed separately
+
+7️ OWNERSHIP & ACCESS
+
+Full ownership of the website belongs to EPIC Model College
+
+Admin login credentials must be shared after project completion
+
+No content or code reuse without client permission
+
+8️SUPPORT
+
+30 days free bug-fix support after launch
+
+Optional maintenance available (separate agreement)
+
+9️ CONFIDENTIALITY
+
+All project materials, discussions, and content are confidential and family-owned.
